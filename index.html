@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Portfolio. – Rotsy Iadanana</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+  <!-- ══ NAVBAR ══ -->
+  <nav class="navbar">
+    <div class="logo">Portfolio<span></span></div>
+
+    <ul class="nav-center" id="navCenter">
+      <li><a href="#home"      class="nav-link active" data-section="home">Accueil</a></li>
+      <li><a href="#about"     class="nav-link"        data-section="about">Apropos</a></li>
+      <li><a href="#portfolio" class="nav-link"        data-section="portfolio">Portfolio</a></li>
+      <li><a href="#service"   class="nav-link"        data-section="service">Service</a></li>
+      <li><a href="#contact"   class="nav-link"        data-section="contact">Contact</a></li>
+    </ul>
+
+    <div class="nav-right">
+      <!-- Dark / Light toggle -->
+      <label class="theme-toggle" title="Changer le thème">
+        <input type="checkbox" id="themeCheck" />
+        <div class="toggle-track">
+          <i class="fa-solid fa-sun  icon-sun"></i>
+          <i class="fa-solid fa-moon icon-moon"></i>
+        </div>
+        <div class="toggle-thumb"></div>
+      </label>
+
+      <!-- Hamburger -->
+      <div class="hamburger" id="hamburger">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ══ HOME ══ -->
+  <section class="section" id="home">
+    <div class="home-content">
+
+      <div class="home-text">
+        <h1 class="hero-name">Rotsy Iadanana</h1>
+        <h2 class="hero-role">Je suis un <span class="typed-text" id="typed"></span><span class="cursor">|</span></h2>
+        <p class="hero-desc">
+          Etudiant L1 , Mention DA2I a l'Ecole de Management et d'Innovation Technologique
+        </p>
+        <div class="home-actions">
+          <a href="#" class="btn-primary"><i class="fa fa-download"></i> Download CV</a>
+          <div class="social-icons">
+            <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Animated photo -->
+      <div class="home-image">
+        <div class="ring-spin-2"></div>
+        <div class="ring-spin-1"></div>
+        <div class="ring-arc"></div>
+        <div class="ring-glow"></div>
+        <div class="img-wrapper">
+          <!-- Remplace l'URL par ta photo -->
+          <img src="WhatsApp Image 2026-02-23 at 10.58.10.jpeg" alt="Rotsy" />
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══ ABOUT ══ -->
+  <section class="section hidden" id="about">
+    <div class="container">
+      <h2 class="section-title">À <span>Propos</span></h2>
+      <div class="about-grid">
+
+        <div class="about-img-wrap">
+          <img src="IMG_3851.JPG" alt="Rotsy" />
+        </div>
+
+        <div class="about-info">
+          <h3>Qui suis-je ?</h3>
+          <p>Je suis <strong>TAHIRILALAINA Rotsy Iadanana</strong> développeur web et passionné de technologie. Basé à Madagascar, j'apprend encore pour maitriser la programmation , aidant les autres développeurs à progresser chaque jour.</p>
+          <p>Mon expérience dans le développement front-end et la création de contenu digital, je combine créativité et technique pour livrer des projets impactants.</p>
+
+          <!-- Skill bars -->
+          <div class="skills">
+            <div class="skill-row">
+              <div class="skill-label"><span>HTML / CSS</span><span>95%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="95"></div></div>
+            </div>
+            <div class="skill-row">
+              <div class="skill-label"><span>JavaScript / React</span><span>90%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
+            </div>
+            <div class="skill-row">
+              <div class="skill-label"><span>Node.js / Express</span><span>80%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+            </div>
+            <div class="skill-row">
+              <div class="skill-label"><span>UI/UX Design</span><span>75%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+            </div>
+          </div>
+
+          <div class="about-stats">
+            <div class="stat"><span>1+</span><p>Année d'expérience</p></div>
+            <div class="stat"><span>2</span><p>Projets réalisés</p></div>
+            <div class="stat"><span>50K+</span><p>Abonnés Instagram</p></div>
+          </div>
+          <a href="#contact" class="btn-primary nav-trigger" data-target="contact">
+            <i class="fa fa-envelope"></i> Me contacter
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ PORTFOLIO ══ -->
+  <section class="section hidden" id="portfolio">
+    <div class="container">
+      <h2 class="section-title">Mon <span>Portfolio</span></h2>
+      <div class="portfolio-grid">
+
+        <div class="portfolio-card">
+          <div class="card-img" style="background:#141e2a; padding: 0; height: 220px;">&#60;/&#62;
+            <img src="nnn.png"
+            alt="Mada Travel"
+            style="width: 100%; height: 100%; object-fit: cover; opacity: 1; filter: brightness(1.1) contrast(1.1);">
+          </div>
+          <div class="card-info">
+            <h4>MADA TRAVEL</h4>
+            <p>Site de voyage situer A Madagascar pour faciliter le tourisme </p>
+            <div class="card-tags"><span>HTML</span><span>CSS</span><span>JS</span></div>
+            <a href="https://lando301.github.io/Projet-Groupe-3/" target="_blank" class="card-link">Voir le projet <i class="fa fa-arrow-right"></i></a>
+            
+          </div>
+        </div>
+
+        
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ SERVICE ══ -->
+  <section class="section hidden" id="service">
+    <div class="container">
+      <h2 class="section-title">Mes <span>Services</span></h2>
+      <div class="services-grid">
+
+        <div class="service-card">
+          <div class="service-icon"><i class="fa fa-code"></i></div>
+          <h4>Développement Web</h4>
+          <p>Création de sites web et d'applications sur-mesure, performants, accessibles et responsives, adaptés à vos besoins.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon"><i class="fa fa-mobile-alt"></i></div>
+          <h4>Développement Mobile</h4>
+          <p>Applications mobiles cross-platform pour iOS et Android avec React Native, offrant une expérience utilisateur fluide.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon"><i class="fa fa-play-circle"></i></div>
+          <h4>Création de Contenu</h4>
+          <p>Production de tutoriels vidéo de qualité sur la programmation et le développement, pour accélérer votre apprentissage.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon"><i class="fa fa-palette"></i></div>
+          <h4>UI/UX Design</h4>
+          <p>Conception d'interfaces modernes, intuitives et esthétiques qui améliorent l'expérience utilisateur de vos produits.</p>
+        </div>
+
+        
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ CONTACT ══ -->
+  <section class="section hidden" id="contact">
+    <div class="container">
+      <h2 class="section-title">Me <span>Contacter</span></h2>
+      <div class="contact-wrapper">
+
+        <div class="contact-info">
+          <h3>Parlons de votre projet</h3>
+          <p>Vous avez un projet en tête ou une question ? N'hésitez pas à me contacter, je vous répondrai dans les 24h.</p>
+          <div class="contact-details">
+            <div class="contact-item"><i class="fa fa-envelope"></i><span>rotsyiadananatahirilalaina@gmail.com</span></div>
+            <div class="contact-item"><i class="fa fa-phone"></i><span>+261 38 26 781 10</span></div>
+            <div class="contact-item"><i class="fa fa-map-marker-alt"></i><span>Ambatomena , Fianarantsoa</span></div>
+          </div>
+          <div class="contact-socials">
+            <a href="#"><i class="fa-brands fa-github"></i></a>
+            <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contactForm">
+          <div class="form-group"><input type="text"  placeholder="Votre nom"   required /></div>
+          <div class="form-group"><input type="email" placeholder="Votre email"  required /></div>
+          <div class="form-group"><input type="text"  placeholder="Sujet" /></div>
+          <div class="form-group"><textarea rows="5"  placeholder="Votre message" required></textarea></div>
+          <button type="submit" class="btn-primary">
+            Envoyer <i class="fa fa-paper-plane"></i>
+          </button>
+          <p class="form-success" id="formSuccess">✅ Message envoyé avec succès !</p>
+        </form>
+
+      </div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
